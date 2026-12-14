@@ -2,7 +2,7 @@
   "site": {
     "version": "1.0.1",
     "heroImage": "https://cdna.artstation.com/p/assets/images/images/095/886/172/large/art3xile-last-prj0-6.jpg",
-    "aboutBannerImage": "https://cdnb.artstation.com/p/assets/images/images/095/886/063/large/art3xile-aidemon.jpg?1769771852",
+    "aboutBannerImage": "https://cdna.artstation.com/p/assets/images/images/102/733/406/large/art3xile-iademonajustado1.webp?1790431688",
     "canonicalUrl": "https://ja-tm.github.io/Art3xile/"
   },
   "stepLabels": ["Design Sheet", "Turnaround", "Expressions & Detail", "Final Design"],
@@ -89,7 +89,7 @@
     }
   ],
   "illustrations": [
-    { "src": "https://cdnb.artstation.com/p/assets/images/images/095/886/063/large/art3xile-aidemon.jpg?1769771852", "title": "AI Demon", "tag": "Cyberpunk · Key art", "cat": "OC", "published": true, "order": 1 },
+    { "src": "https://cdna.artstation.com/p/assets/images/images/102/733/406/large/art3xile-iademonajustado1.webp?1790431688", "title": "AI Demon", "tag": "Cyberpunk · Key art", "cat": "OC", "published": true, "order": 1 },
     { "src": "https://cdna.artstation.com/p/assets/images/images/095/886/172/large/art3xile-last-prj0-6.jpg?1769772072", "title": "Le Chevalier D Eon", "tag": "Fan Art", "cat": "Fan Art", "published": true, "order": 2 },
     { "src": "https://cdna.artstation.com/p/assets/images/images/095/872/494/large/art3xile-sumo-dsarrollo9.jpg?1769728966", "title": "God of the Hot Springs", "tag": "Comic illustration", "cat": "OC", "published": true, "order": 3 },
     { "src": "https://cdna.artstation.com/p/assets/images/images/095/886/372/large/art3xile-mission10-2.jpg?1769772623", "title": "Mission 10", "tag": "Scene illustration", "cat": "OC", "published": true, "order": 4 },
